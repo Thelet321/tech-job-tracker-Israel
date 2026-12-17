@@ -917,6 +917,16 @@
           <option value="ai">AI / ML / Data</option>
           <option value="student">סטודנט / מתמחה</option>
         </select>
+
+        <select id="locationFilter" class="filter-select">
+          <option value="all">כל המיקומים</option>
+          <option value="center">מרכז, גוש דן ושרון</option>
+          <option value="jerusalem">ירושלים והסביבה</option>
+          <option value="north">חיפה והצפון</option>
+          <option value="south">באר שבע והדרום</option>
+          <option value="remote">מהבית</option>
+          <option value="unknown">לא צוינה עיר</option>
+        </select>
       </div>
 
       <div class="tabs-row">
@@ -1019,6 +1029,21 @@
     const searchInput = document.getElementById('searchInput');
     const referralFilter = document.getElementById('referralFilter');
     const roleFilter = document.getElementById('roleFilter');
+    const locationFilter = document.getElementById('locationFilter');
+    const LOCATION_REGIONS = {
+      center: ['tel aviv', 'tel-aviv', 'telaviv', 'תל אביב', 'תל-אביב', 'ramat gan', 'רמת גן', 'givatayim', 'גבעתיים', 'gush dan', 'גוש דן', 'herzliya', 'herzelia', 'הרצליה', 'holon', 'חולון', 'bat yam', 'בת ים', 'bnei brak', 'בני ברק', 'petah tikva', 'petach tikva', 'petah tiqva', 'פתח תקווה', 'פתח תקוה', 'rishon', 'ראשון לציון', 'rehovot', 'רחובות', 'ness ziona', 'nes ziona', 'נס ציונה', 'lod', 'לוד', 'ramla', 'רמלה', 'modiin', "modi'in", 'מודיעין', 'kfar saba', 'כפר סבא', "ra'anana", 'raanana', 'רעננה', 'hod hasharon', 'הוד השרון', 'netanya', 'נתניה', 'rosh haayin', "rosh ha'ayin", 'ראש העין', 'airport city', 'yehud', 'יהוד', 'or yehuda', 'אור יהודה', "beer ya'acov", 'beer yaakov', 'באר יעקב', 'shoham', 'שוהם', 'kfar yona', 'center', 'central', 'מרכז', 'shephelah', 'sharon', 'שרון'],
+      jerusalem: ['jerusalem', 'ירושלים', 'beit shemesh', 'בית שמש', 'mevaseret', 'מבשרת'],
+      north: ['haifa', 'חיפה', 'yokneam', 'yoqneam', 'יקנעם', 'caesarea', 'קיסריה', 'tirat carmel', 'טירת כרמל', 'nazareth', 'נצרת', 'migdal haemek', 'מגדל העמק', 'karmiel', 'כרמיאל', 'hadera', 'חדרה', 'north', 'צפון', 'galil', 'גליל', 'matam'],
+      south: ['beer sheva', "be'er sheva", 'beersheba', 'beer-sheva', 'באר שבע', 'באר-שבע', 'ofakim', 'אופקים', 'ashdod', 'אשדוד', 'ashkelon', 'אשקלון', 'kiryat gat', 'קריית גת', 'קרית גת', 'sderot', 'שדרות', 'dimona', 'דימונה', 'yeruham', 'ירוחם', 'netivot', 'נתיבות', 'south', 'דרום', 'negev', 'נגב', 'eilat', 'אילת'],
+      remote: ['remote', 'מהבית', 'work from home', 'wfh']
+    };
+    function jobMatchesLocation(job, region) {
+      if (region === 'all') return true;
+      const text = `${job.location || ''} ${job.title || ''}`.toLowerCase();
+      const hits = (keys) => keys.some(k => text.includes(k));
+      if (region === 'unknown') return !Object.values(LOCATION_REGIONS).some(hits);
+      return hits(LOCATION_REGIONS[region] || []);
+    }
     const toast = document.getElementById('toast');
     const refreshBtn = document.getElementById('refreshBtn');
     const auditModal = document.getElementById('auditModal');
@@ -1296,6 +1321,7 @@
       const q = searchInput.value.trim().toLowerCase();
       const refFilter = referralFilter.value;
       const role = roleFilter.value;
+      const region = locationFilter.value;
 
       const filtered = allJobs.filter(job => {
         const h = computeHash(job.company, job.title, job.url);
@@ -1313,6 +1339,8 @@
           if (refFilter === 'dana' && !contact.includes('דנה') && !type.includes('דנה')) return false;
           if (refFilter === 'direct' && !type.includes('ישיר')) return false;
         }
+
+        if (!jobMatchesLocation(job, region)) return false;
 
         if (role !== 'all') {
           const title = job.title.toLowerCase();
@@ -1552,6 +1580,7 @@
     searchInput.addEventListener('input', renderJobs);
     referralFilter.addEventListener('change', renderJobs);
     roleFilter.addEventListener('change', renderJobs);
+    locationFilter.addEventListener('change', renderJobs);
     refreshBtn.addEventListener('click', () => {
       fetchJobs();
       showToast('הנתונים רועננו');

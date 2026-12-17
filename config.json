@@ -20,6 +20,7 @@
   ],
   "excluded_roles": [
     "Manual QA",
+    "DevOps",
     "Customer Success",
     "Operations",
     "Technical Support",

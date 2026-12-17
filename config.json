@@ -6,24 +6,28 @@
   "target_roles": [
     "Software Development",
     "Backend",
-    "Frontend",
     "Fullstack",
+    "Frontend",
     "Mobile",
+    "Python Developer",
+    "Linux / Systems Software",
+    "Embedded Software",
+    "Networking Software",
+    "Security Software Development",
+    "Software Automation",
     "AI/ML",
-    "Data Science",
-    "Algorithms",
-    "MLOps",
-    "Software Automation"
+    "Data Engineering"
   ],
   "excluded_roles": [
     "Manual QA",
-    "DevOps",
     "Customer Success",
     "Operations",
     "Technical Support",
     "Sales",
     "Marketing",
     "HR",
-    "Finance"
+    "Finance",
+    "Hardware Engineering",
+    "Verification (ASIC/FPGA)"
   ]
 }

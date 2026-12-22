@@ -1,38 +1,39 @@
 {
   "last_run": {
-    "timestamp": "2026-12-22T00:49:04.933641+00:00",
+    "timestamp": "2026-12-22T14:18:30.766348+00:00",
     "status": "completed",
     "companies": {
       "total": 358,
-      "successful_scrapes": 291,
-      "failed_scrapes": 67,
+      "successful_scrapes": 294,
+      "failed_scrapes": 64,
       "scrape_methods": {
-        "ats_api": 22,
-        "html": 267,
-        "playwright": 2,
+        "ats_api": 23,
+        "html": 268,
+        "playwright": 3,
         "unknown": 0
       },
       "failure_breakdown": {
         "403": 24,
-        "SPA": 7,
         "Network exception: ConnectionError": 5,
-        "429": 12,
+        "SPA": 8,
+        "429": 9,
         "LinkedIn": 6,
         "Network exception: SSLError": 2,
         "HTTP error 247": 1,
-        "Timeout": 7,
+        "Timeout": 5,
         "HTTP error 400": 1,
         "HTTP error 491": 1,
+        "HTTP error 500": 1,
         "HTTP error 502": 1
       },
       "broken_404": []
     },
     "filtering": {
-      "candidate_links_found": 485,
-      "unseen_candidates": 423,
+      "candidate_links_found": 477,
+      "unseen_candidates": 420,
       "skipped_short_description": 0,
-      "rejected_excessive_min_yoe": 195,
-      "rejected_location_gate": 84,
+      "rejected_excessive_min_yoe": 193,
+      "rejected_location_gate": 83,
       "rejected_closed_posting": 2,
       "playwright_detail_fetch_cap_hits": 0
     },
@@ -70,12 +71,6 @@
     ],
     "yoe_rejected_sample": [
       {
-        "company": "AI21 Labs",
-        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-        "matched_phrase": "3+ years",
-        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-      },
-      {
         "company": "Alice (Formerly ActiveFence)",
         "title": "GenAI Security Researcher (UK)",
         "matched_phrase": "3+ years of",
@@ -94,10 +89,16 @@
         "url": "https://alice.io/positions/position-fe_474"
       },
       {
-        "company": "apple",
-        "title": "Firmware Bluetooth Engineer",
-        "matched_phrase": "5+ years of",
-        "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR"
+        "company": "Alice (Formerly ActiveFence)",
+        "title": "GenAI Security Researcher",
+        "matched_phrase": "5+ years of hands-on",
+        "url": "https://alice.io/positions/position-8c_47a"
+      },
+      {
+        "company": "AI21 Labs",
+        "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+        "matched_phrase": "3+ years",
+        "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
       }
     ],
     "spa_failures_sample": [
@@ -112,6 +113,11 @@
         "reason": "No job links found after rendering"
       },
       {
+        "company": "Gavish",
+        "url": "https://gavish.com/careers/",
+        "reason": "No job links found after rendering"
+      },
+      {
         "company": "Haat",
         "url": "https://careers.haat.delivery/open-positions",
         "reason": "No job links found after rendering"
@@ -119,11 +125,6 @@
       {
         "company": "Kendago",
         "url": "https://www.kendago.com/career/",
-        "reason": "No job links found after rendering"
-      },
-      {
-        "company": "Ness",
-        "url": "https://www.ness-tech.co.il/careers/",
         "reason": "No job links found after rendering"
       }
     ],
@@ -137,19 +138,19 @@
           "title": "Formal Verification student",
           "url": "https://jobs.apple.com/en-il/details/200697678-1451/formal-verification-student?team=HRDWR",
           "location": "Haifa / Herzliya",
-          "experience": "Student position (Formal Verification student)",
+          "experience": "Student position, explicit entry-level/graduate signal.",
           "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-1451\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain? No wo"
+        },
+        {
+          "company": "Mobileye",
+          "title": "ASIC Design CAD Engineer",
+          "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
+          "location": "Haifa, Israel",
+          "experience": "2 years of experience required (fits 0-2 YOE range)",
+          "text_snippet": "We are looking for a talented energetic customer-obsessed team player, with knowledge of Logic design environment, scripting experience, and strong self-motivation to develop Tools and Scripts and perform Logic Design flows as part of an ASIC Design CAD Engineer role developing next-generation autonomous vehicles EYQ chips. \n\nWhat will your job look like:\nDevelop and implement design automation tools and scripts.\nPerform logic design flows from high-level design to synthesis and power analysis.\nEvaluate and explore new automation technologies and advocate for efficiency improvements.\nEvaluate "
         }
       ],
       "rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-          "location": "Tel Aviv",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 3+ years"
-        },
         {
           "company": "Alice (Formerly ActiveFence)",
           "title": "GenAI Security Researcher (UK)",
@@ -173,6 +174,22 @@
           "location": "Ramat Gan",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "url": "https://alice.io/positions/position-8c_47a",
+          "location": "Ramat Gan",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+          "location": "Tel Aviv",
+          "rejection_stage": "experience_gate",
+          "reason": "Minimum YOE exceeds 2: 3+ years"
         },
         {
           "company": "apple",
@@ -213,14 +230,6 @@
           "location": "Herzliya",
           "rejection_stage": "experience_gate",
           "reason": "Minimum YOE exceeds 2: 5+ years of"
-        },
-        {
-          "company": "apple",
-          "title": "PHY Firmware Design & Development Engineer",
-          "url": "https://jobs.apple.com/en-il/details/200696454-0881/phy-firmware-design-development-engineer?team=HRDWR",
-          "location": "Israel",
-          "rejection_stage": "experience_gate",
-          "reason": "Minimum YOE exceeds 2: 5+ years of experience"
         }
       ],
       "final_approved_count": 0
@@ -231,294 +240,53 @@
         "title": "Formal Verification student",
         "url": "https://jobs.apple.com/en-il/details/200697678-1451/formal-verification-student?team=HRDWR",
         "location": "Haifa / Herzliya",
-        "experience": "Student position (Formal Verification student)",
+        "experience": "Student position, explicit entry-level/graduate signal.",
         "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-1451\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain? No wo",
-        "reason": "The role is for hardware verification (Formal Verification student in Apple's Hardware group, dealing with RTL/Verilog and hardware development), which falls under excluded_roles (Hardware Engineering) rather than target roles.",
+        "reason": "The role belongs to Hardware Engineering ('Formal Verification student' under Hardware / RTL / Verilog verification), which is explicitly listed in config.excluded_roles.",
+        "failed_checks": []
+      },
+      {
+        "company": "Mobileye",
+        "title": "ASIC Design CAD Engineer",
+        "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
+        "location": "Haifa, Israel",
+        "experience": "2 years of experience required (fits 0-2 YOE range)",
+        "text_snippet": "We are looking for a talented energetic customer-obsessed team player, with knowledge of Logic design environment, scripting experience, and strong self-motivation to develop Tools and Scripts and perform Logic Design flows as part of an ASIC Design CAD Engineer role developing next-generation autonomous vehicles EYQ chips. \n\nWhat will your job look like:\nDevelop and implement design automation tools and scripts.\nPerform logic design flows from high-level design to synthesis and power analysis.\nEvaluate and explore new automation technologies and advocate for efficiency improvements.\nEvaluate ",
+        "reason": "The role is 'ASIC Design CAD Engineer', which falls under Hardware Engineering / ASIC design flows, explicitly included in config.excluded_roles.",
         "failed_checks": [
           "is_target_role"
         ]
       }
     ],
-    "conclusions": "ריצת הקרולר סובלת ממספר צווארי בקבוק משמעותיים: ראשית, משרת ה-Student שאושרה שגויה מכיוון שהיא שייכת לתחום חומרה (Hardware Engineering / RTL) המוחרג בהגדרות התצורה. שנית, קיימת בעיית SPA חמורה (כגון באמזון ובחברות נוספות) שמונעת חילוץ משרות, וכן חסימות HTTP 403 ו-429 רבות המעידות על הצורך בניהול טוב יותר של פרוקסי או User-Agents. שלישית, שער ניסיון העבודה פסל כראוי משרות הדורשות מעל שנתיים ניסיון, אך נראה שחלק מהמשרות שוייכו בצורה שגויה לתחומים מוחרגים או שלא זוהו כראוי ברמת המיקום.",
+    "conclusions": "ריצת הסריקה סבלה מבעיות דיוק חמורות בשלב סינון התפקידים (AI), שכן שני המשרות שאושרו לבסוף שייכות לתחום ה-Hardware Engineering שנמצא במפורש ברשימת החרגה (excluded_roles). בנוסף, קיים צוואר בקבוק משמעותי בזחילה עקב 64 כשלונות טעינה (כגון שגיאות 403 ו-יכולות SPA חסרות), וכן סינון שגוי של משרות רבות בשער המיקום ועקב דרישות שנות ניסיון מחמירות מדי.",
     "recommendations": [
-      "יש לעדכן את מסנן התפקידים כך שיזהה ויסנן בצורה אקטיבית משרות חומרה ו-RTL (כגון Formal Verification ו-ASIC) הנופלות תחת החרגת Hardware Engineering.",
-      "יש לשפר את מנגנון הרינדור לעבודה מול דפי SPA ואתרים מורכבים (כמו Amazon ו-Elbit Systems) שבהם לא נמצאו קישורים למשרות לאחר טעינה.",
-      "מומלץ להוסיף מנגנון השהיה (Rate Limiting) ורוטציית פרוקסי כדי לצמצם את כמות שגיאות ה-403 וה-429 (המהוות יחד 36 מתוך 67 כשלי סריקה).",
-      "יש לשפר את אימות המיקום (Location Gate) כדי לצמצם נפילות שגויות של משרות רלוונטיות הנובעות מפורמטים מורכבים של מיקום בדפי קריירה גלובליים."
+      "יש לעדכן ולחזק את ההנחיות למודל ה-AI כדי למנוע אישור משרות חומרת מחשב (Hardware/ASIC/Verification) המופיעות ברשימת ה-excluded_roles של התצורה.",
+      "יש לשפר את הטיפול באתרים המבוססים על Single Page Application (SPA) ובשגיאות 403 (למשל באמצעות שילוב Playwright או מנגנוני מעקף מתקדמים), שכן דווחו 8 נפילות SPA ו-24 שגיאות 403 מתוך 358 חברות.",
+      "מומלץ לבדוק מחדש את מנגנון סינון המיקום (location_gate), שכן 83 משרות נדחו שם, כולל מקרים שבהם ייתכן והמיקום בישראל פוספס עקב פורמט טקסט לא סטנדרטי בדפי הקריירה."
     ],
     "second_judge": [
       {
         "job_index": 1,
         "is_single_specific_job": true,
+        "is_target_role": true,
+        "is_matching_yoe": true,
+        "is_matching_location": true,
+        "approved": false,
+        "reason": "The role belongs to Hardware Engineering ('Formal Verification student' under Hardware / RTL / Verilog verification), which is explicitly listed in config.excluded_roles."
+      },
+      {
+        "job_index": 2,
+        "is_single_specific_job": true,
         "is_target_role": false,
         "is_matching_yoe": true,
         "is_matching_location": true,
         "approved": false,
-        "reason": "The role is for hardware verification (Formal Verification student in Apple's Hardware group, dealing with RTL/Verilog and hardware development), which falls under excluded_roles (Hardware Engineering) rather than target roles."
+        "reason": "The role is 'ASIC Design CAD Engineer', which falls under Hardware Engineering / ASIC design flows, explicitly included in config.excluded_roles."
       }
     ],
     "audit_status": "completed"
   },
   "runs": [
-    {
-      "timestamp": "2026-12-20T12:32:10.015211+00:00",
-      "status": "completed",
-      "companies": {
-        "total": 358,
-        "successful_scrapes": 277,
-        "failed_scrapes": 81,
-        "scrape_methods": {
-          "ats_api": 23,
-          "html": 251,
-          "playwright": 3,
-          "unknown": 0
-        },
-        "failure_breakdown": {
-          "403": 23,
-          "Network exception: ConnectionError": 5,
-          "SPA": 26,
-          "LinkedIn": 6,
-          "429": 10,
-          "Network exception: SSLError": 2,
-          "Timeout": 5,
-          "HTTP error 247": 1,
-          "HTTP error 400": 1,
-          "HTTP error 491": 1,
-          "HTTP error 502": 1
-        },
-        "broken_404": []
-      },
-      "filtering": {
-        "candidate_links_found": 460,
-        "unseen_candidates": 411,
-        "skipped_short_description": 0,
-        "rejected_excessive_min_yoe": 184,
-        "rejected_location_gate": 93,
-        "rejected_closed_posting": 1,
-        "playwright_detail_fetch_cap_hits": 0
-      },
-      "location_rejected_sample": [
-        {
-          "company": "AllCloud",
-          "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-          "page_location": "București, RO",
-          "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all"
-        },
-        {
-          "company": "AllCloud",
-          "title": "Forward Deployed Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "page_location": "Romania",
-          "url": "https://allcloud.io/careers/co/romania/ED.57F/forward-deployed-engineer/all"
-        }
-      ],
-      "yoe_rejected_sample": [
-        {
-          "company": "AI21 Labs",
-          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-          "matched_phrase": "3+ years",
-          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "GenAI Security Researcher (UK)",
-          "matched_phrase": "3+ years of",
-          "url": "https://alice.io/positions/position-89_579"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Child Safety Researcher",
-          "matched_phrase": "Minimum 5 years of",
-          "url": "https://alice.io/positions/position-38_576"
-        },
-        {
-          "company": "Alice (Formerly ActiveFence)",
-          "title": "AI Full-stack Engineer",
-          "matched_phrase": "5+ years",
-          "url": "https://alice.io/positions/position-fe_474"
-        },
-        {
-          "company": "AllCloud",
-          "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-          "matched_phrase": "3+ years of experience",
-          "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all"
-        }
-      ],
-      "spa_failures_sample": [
-        {
-          "company": "abra",
-          "url": "https://www.abra-it.com/en/career/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Amazon",
-          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Amarel",
-          "url": "https://www.amarel.net/careers1/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "Bringup",
-          "url": "https://bringup.io/come-work-with-us/",
-          "reason": "No job links found after rendering"
-        },
-        {
-          "company": "co-impact",
-          "url": "https://co-impact.org.il/%D7%9E%D7%95%D7%A2%D7%9E%D7%93%D7%99%D7%9D/",
-          "reason": "No job links found after rendering"
-        }
-      ],
-      "ai": {
-        "batches_sent": 17,
-        "http_429_count": 0,
-        "circuit_breaker_triggered": false,
-        "approved_jobs": [
-          {
-            "company": "Mobileye",
-            "title": "ASIC Design CAD Engineer",
-            "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
-            "location": "Haifa",
-            "experience": "2 years of experience",
-            "text_snippet": "We are looking for a talented energetic customer-obsessed team player, with knowledge of Logic design environment, scripting experience, and strong self-motivation to develop Tools and Scripts and perform Logic Design flows as part of an ASIC Design CAD Engineer role developing next-generation autonomous vehicles EYQ chips. \n\nWhat will your job look like:\nDevelop and implement design automation tools and scripts.\nPerform logic design flows from high-level design to synthesis and power analysis.\nEvaluate and explore new automation technologies and advocate for efficiency improvements.\nEvaluate "
-          }
-        ],
-        "rejected_sample": [
-          {
-            "company": "AI21 Labs",
-            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
-            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
-            "location": "Tel Aviv",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "GenAI Security Researcher (UK)",
-            "url": "https://alice.io/positions/position-89_579",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Child Safety Researcher",
-            "url": "https://alice.io/positions/position-38_576",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
-          },
-          {
-            "company": "Alice (Formerly ActiveFence)",
-            "title": "AI Full-stack Engineer",
-            "url": "https://alice.io/positions/position-fe_474",
-            "location": "Ramat Gan",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years"
-          },
-          {
-            "company": "AllCloud",
-            "title": "D&A - Generative AI Engineer Professional Services  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/90.570/da-generative-ai-engineer/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 3+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "G&A - IT Specialist IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/israel/3B.47E/ga-it-specialist/all",
-            "location": "Ra'anana, Israel",
-            "rejection_stage": "experience_gate",
-            "reason": "Minimum YOE exceeds 2: 5+ years of experience"
-          },
-          {
-            "company": "AllCloud",
-            "title": "AWS Connect Engineer (VoIP) Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/C3.57F/aws-connect-engineer-voip/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "BI Developer IT/IS  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/ED.57D/bi-developer/all",
-            "location": "Romania",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: Romania"
-          },
-          {
-            "company": "AllCloud",
-            "title": "CloudOps Engineer Other  ·  Full-time  ·  Intermediate",
-            "url": "https://allcloud.io/careers/co/romania/0A.57B/cloudops-engineer/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          },
-          {
-            "company": "AllCloud",
-            "title": "Data Engineer (Hebrew Speaker) Professional Services  ·  Full-time",
-            "url": "https://allcloud.io/careers/co/romania/EC.379/data-engineer-hebrew-speaker/all",
-            "location": "București, RO",
-            "rejection_stage": "location_gate",
-            "reason": "Explicit non-Israel location: București, RO"
-          }
-        ],
-        "final_approved_count": 0
-      },
-      "demoted_false_positives": [
-        {
-          "company": "Mobileye",
-          "title": "ASIC Design CAD Engineer",
-          "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
-          "location": "Haifa",
-          "experience": "2 years of experience",
-          "text_snippet": "We are looking for a talented energetic customer-obsessed team player, with knowledge of Logic design environment, scripting experience, and strong self-motivation to develop Tools and Scripts and perform Logic Design flows as part of an ASIC Design CAD Engineer role developing next-generation autonomous vehicles EYQ chips. \n\nWhat will your job look like:\nDevelop and implement design automation tools and scripts.\nPerform logic design flows from high-level design to synthesis and power analysis.\nEvaluate and explore new automation technologies and advocate for efficiency improvements.\nEvaluate ",
-          "reason": "The role 'ASIC Design CAD Engineer' involves hardware design automation and chip development tools, which falls under 'Hardware Engineering' or 'Verification (ASIC/FPGA)', explicitly listed in excluded_roles.",
-          "failed_checks": [
-            "is_target_role"
-          ]
-        }
-      ],
-      "conclusions": "הרן סובל ממספר צווארי בקבוק מרכזיים: כשלים בטעינת עמודי SPA (כ-26 מקרים) ושגיאות 403 (כ-23 מקרים) המונעים סריקה של חברות רבות. בנוסף, משרות רבות נדחות בשעער הניסיון (184) ומיקום (93), והמשרה היחידה שאושרה בפועל נדחתה בסופו של דבר משום שהיא שייכת לתחום חומרה/ASIC שנכלל ברשימת ההחרגות.",
-      "recommendations": [
-        "יש לשפר את מנגנון הרינדור (Playwright/SPA) כדי להתמודד עם 26 כשלֵי ה-SPA ו-23 שגיאות ה-403 שנצפו במדגם, על מנת לצמצם אובדן לידים.",
-        "יש לעדכן את פילטר תפקידי היעד או להנחות את מודל ה-AI לדייק יותר בהבחנה בין פיתוח תוכנה טהור לבין תחומי חומרה וחיתוך חומרה/ASIC (כגון ASIC Design CAD Engineer) כדי למנוע אישור שגוי של משרות מוחרגות.",
-        "מומלץ לבחון מחדש את הגדרות סינון ה-YOE (שדחו 184 משרות) ומיקום (שדחו 93 משרות) כדי לוודא שאין סינון יתר של משרות מתאימות, במיוחד לאור העובדה שנותרה רק משרה מאושרת אחת בסוף הפעולה."
-      ],
-      "second_judge": [
-        {
-          "job_index": 1,
-          "is_single_specific_job": true,
-          "is_target_role": false,
-          "is_matching_yoe": true,
-          "is_matching_location": true,
-          "approved": false,
-          "reason": "The role 'ASIC Design CAD Engineer' involves hardware design automation and chip development tools, which falls under 'Hardware Engineering' or 'Verification (ASIC/FPGA)', explicitly listed in excluded_roles."
-        }
-      ],
-      "audit_status": "completed"
-    },
     {
       "timestamp": "2026-12-20T18:33:53.616669+00:00",
       "status": "completed",
@@ -1590,6 +1358,293 @@
           "is_matching_location": true,
           "approved": false,
           "reason": "The role is for hardware verification (Formal Verification student in Apple's Hardware group, dealing with RTL/Verilog and hardware development), which falls under excluded_roles (Hardware Engineering) rather than target roles."
+        }
+      ],
+      "audit_status": "completed"
+    },
+    {
+      "timestamp": "2026-12-22T14:18:30.766348+00:00",
+      "status": "completed",
+      "companies": {
+        "total": 358,
+        "successful_scrapes": 294,
+        "failed_scrapes": 64,
+        "scrape_methods": {
+          "ats_api": 23,
+          "html": 268,
+          "playwright": 3,
+          "unknown": 0
+        },
+        "failure_breakdown": {
+          "403": 24,
+          "Network exception: ConnectionError": 5,
+          "SPA": 8,
+          "429": 9,
+          "LinkedIn": 6,
+          "Network exception: SSLError": 2,
+          "HTTP error 247": 1,
+          "Timeout": 5,
+          "HTTP error 400": 1,
+          "HTTP error 491": 1,
+          "HTTP error 500": 1,
+          "HTTP error 502": 1
+        },
+        "broken_404": []
+      },
+      "filtering": {
+        "candidate_links_found": 477,
+        "unseen_candidates": 420,
+        "skipped_short_description": 0,
+        "rejected_excessive_min_yoe": 193,
+        "rejected_location_gate": 83,
+        "rejected_closed_posting": 2,
+        "playwright_detail_fetch_cap_hits": 0
+      },
+      "location_rejected_sample": [
+        {
+          "company": "Buildots",
+          "title": "Schedule Integration Specialist Full-time London, UK Read more",
+          "page_location": "London, GB",
+          "url": "https://buildots.com/careers/E7.67A/"
+        },
+        {
+          "company": "EY ISRAEL",
+          "title": "Learn about AI-empowered career experiences at EY",
+          "page_location": "Select your locationLocal sites / Select your location",
+          "url": "https://www.ey.com/en_gl/careers/ai"
+        },
+        {
+          "company": "Fullpath",
+          "title": "DevSecOps Engineer Israel: Tel Aviv More Details",
+          "page_location": "Location Type (from Google maps) / Country/Region",
+          "url": "https://www.fullpath.com/careers/co/israel-tel-aviv/F3.578/devsecops-engineer/all/"
+        },
+        {
+          "company": "intuit",
+          "title": "Software Engineering",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/"
+        },
+        {
+          "company": "intuit",
+          "title": "Data Science",
+          "page_location": "EN-USUnited States (EN)Canada (EN)Canada (FR)India (EN) / EN-US",
+          "url": "https://www.intuit.com/careers/teams/data-science/"
+        }
+      ],
+      "yoe_rejected_sample": [
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher (UK)",
+          "matched_phrase": "3+ years of",
+          "url": "https://alice.io/positions/position-89_579"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Child Safety Researcher",
+          "matched_phrase": "Minimum 5 years of",
+          "url": "https://alice.io/positions/position-38_576"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "AI Full-stack Engineer",
+          "matched_phrase": "5+ years",
+          "url": "https://alice.io/positions/position-fe_474"
+        },
+        {
+          "company": "Alice (Formerly ActiveFence)",
+          "title": "GenAI Security Researcher",
+          "matched_phrase": "5+ years of hands-on",
+          "url": "https://alice.io/positions/position-8c_47a"
+        },
+        {
+          "company": "AI21 Labs",
+          "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+          "matched_phrase": "3+ years",
+          "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/"
+        }
+      ],
+      "spa_failures_sample": [
+        {
+          "company": "Amazon",
+          "url": "https://www.amazon.jobs/en/search?base_query=&loc_query=Israel&country=ISR",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Elbit Systems Ltd",
+          "url": "https://elbitsystemscareer.com/jobs/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Gavish",
+          "url": "https://gavish.com/careers/",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Haat",
+          "url": "https://careers.haat.delivery/open-positions",
+          "reason": "No job links found after rendering"
+        },
+        {
+          "company": "Kendago",
+          "url": "https://www.kendago.com/career/",
+          "reason": "No job links found after rendering"
+        }
+      ],
+      "ai": {
+        "batches_sent": 18,
+        "http_429_count": 0,
+        "circuit_breaker_triggered": false,
+        "approved_jobs": [
+          {
+            "company": "apple",
+            "title": "Formal Verification student",
+            "url": "https://jobs.apple.com/en-il/details/200697678-1451/formal-verification-student?team=HRDWR",
+            "location": "Haifa / Herzliya",
+            "experience": "Student position, explicit entry-level/graduate signal.",
+            "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-1451\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain? No wo"
+          },
+          {
+            "company": "Mobileye",
+            "title": "ASIC Design CAD Engineer",
+            "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
+            "location": "Haifa, Israel",
+            "experience": "2 years of experience required (fits 0-2 YOE range)",
+            "text_snippet": "We are looking for a talented energetic customer-obsessed team player, with knowledge of Logic design environment, scripting experience, and strong self-motivation to develop Tools and Scripts and perform Logic Design flows as part of an ASIC Design CAD Engineer role developing next-generation autonomous vehicles EYQ chips. \n\nWhat will your job look like:\nDevelop and implement design automation tools and scripts.\nPerform logic design flows from high-level design to synthesis and power analysis.\nEvaluate and explore new automation technologies and advocate for efficiency improvements.\nEvaluate "
+          }
+        ],
+        "rejected_sample": [
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher (UK)",
+            "url": "https://alice.io/positions/position-89_579",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Child Safety Researcher",
+            "url": "https://alice.io/positions/position-38_576",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: Minimum 5 years of"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "AI Full-stack Engineer",
+            "url": "https://alice.io/positions/position-fe_474",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years"
+          },
+          {
+            "company": "Alice (Formerly ActiveFence)",
+            "title": "GenAI Security Researcher",
+            "url": "https://alice.io/positions/position-8c_47a",
+            "location": "Ramat Gan",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "AI21 Labs",
+            "title": "Deep Learning Engineer Full-time Tel Aviv-Yafo",
+            "url": "https://www.ai21.com/careers/deep-learning-engineer/CC.372/",
+            "location": "Tel Aviv",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 3+ years"
+          },
+          {
+            "company": "apple",
+            "title": "Firmware Bluetooth Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697816-1451/firmware-bluetooth-engineer?team=SFTWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "ASIC Logic Design Engineer for Wireless Group",
+            "url": "https://jobs.apple.com/en-il/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of hands-on"
+          },
+          {
+            "company": "apple",
+            "title": "Machine Learning Data Researcher - Q",
+            "url": "https://jobs.apple.com/en-il/details/200665429-0865/machine-learning-data-researcher-q?team=MLAI",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of industry"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-1451/bt-mac-system-engineer?team=HRDWR",
+            "location": "Haifa",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          },
+          {
+            "company": "apple",
+            "title": "BT MAC System Engineer",
+            "url": "https://jobs.apple.com/en-il/details/200697045-0865/bt-mac-system-engineer?team=HRDWR",
+            "location": "Herzliya",
+            "rejection_stage": "experience_gate",
+            "reason": "Minimum YOE exceeds 2: 5+ years of"
+          }
+        ],
+        "final_approved_count": 0
+      },
+      "demoted_false_positives": [
+        {
+          "company": "apple",
+          "title": "Formal Verification student",
+          "url": "https://jobs.apple.com/en-il/details/200697678-1451/formal-verification-student?team=HRDWR",
+          "location": "Haifa / Herzliya",
+          "experience": "Student position, explicit entry-level/graduate signal.",
+          "text_snippet": "Formal Verification student - Jobs at Apple\nBack to search results\nFormal Verification student\nHaifa, Haifa District, Israel\nHardware\nHaifa, Haifa District, Israel\nHerzliya, Tel Aviv District, Israel\nWork Locations (2)\nSubmit Resume\nSummary\nPosted:\nDec 13, 2026\nRole Number:\n200697678-1451\nReady for an intellectual challenge that combines Mathematics and CS theory in the context of hardware development? Keep reading.\nIn this role you will be responsible for developing mathematical proofs using model checking tools, to find RTL(Verilog) bugs or prove their absence\nNot in the Formal domain? No wo",
+          "reason": "The role belongs to Hardware Engineering ('Formal Verification student' under Hardware / RTL / Verilog verification), which is explicitly listed in config.excluded_roles.",
+          "failed_checks": []
+        },
+        {
+          "company": "Mobileye",
+          "title": "ASIC Design CAD Engineer",
+          "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
+          "location": "Haifa, Israel",
+          "experience": "2 years of experience required (fits 0-2 YOE range)",
+          "text_snippet": "We are looking for a talented energetic customer-obsessed team player, with knowledge of Logic design environment, scripting experience, and strong self-motivation to develop Tools and Scripts and perform Logic Design flows as part of an ASIC Design CAD Engineer role developing next-generation autonomous vehicles EYQ chips. \n\nWhat will your job look like:\nDevelop and implement design automation tools and scripts.\nPerform logic design flows from high-level design to synthesis and power analysis.\nEvaluate and explore new automation technologies and advocate for efficiency improvements.\nEvaluate ",
+          "reason": "The role is 'ASIC Design CAD Engineer', which falls under Hardware Engineering / ASIC design flows, explicitly included in config.excluded_roles.",
+          "failed_checks": [
+            "is_target_role"
+          ]
+        }
+      ],
+      "conclusions": "ריצת הסריקה סבלה מבעיות דיוק חמורות בשלב סינון התפקידים (AI), שכן שני המשרות שאושרו לבסוף שייכות לתחום ה-Hardware Engineering שנמצא במפורש ברשימת החרגה (excluded_roles). בנוסף, קיים צוואר בקבוק משמעותי בזחילה עקב 64 כשלונות טעינה (כגון שגיאות 403 ו-יכולות SPA חסרות), וכן סינון שגוי של משרות רבות בשער המיקום ועקב דרישות שנות ניסיון מחמירות מדי.",
+      "recommendations": [
+        "יש לעדכן ולחזק את ההנחיות למודל ה-AI כדי למנוע אישור משרות חומרת מחשב (Hardware/ASIC/Verification) המופיעות ברשימת ה-excluded_roles של התצורה.",
+        "יש לשפר את הטיפול באתרים המבוססים על Single Page Application (SPA) ובשגיאות 403 (למשל באמצעות שילוב Playwright או מנגנוני מעקף מתקדמים), שכן דווחו 8 נפילות SPA ו-24 שגיאות 403 מתוך 358 חברות.",
+        "מומלץ לבדוק מחדש את מנגנון סינון המיקום (location_gate), שכן 83 משרות נדחו שם, כולל מקרים שבהם ייתכן והמיקום בישראל פוספס עקב פורמט טקסט לא סטנדרטי בדפי הקריירה."
+      ],
+      "second_judge": [
+        {
+          "job_index": 1,
+          "is_single_specific_job": true,
+          "is_target_role": true,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "The role belongs to Hardware Engineering ('Formal Verification student' under Hardware / RTL / Verilog verification), which is explicitly listed in config.excluded_roles."
+        },
+        {
+          "job_index": 2,
+          "is_single_specific_job": true,
+          "is_target_role": false,
+          "is_matching_yoe": true,
+          "is_matching_location": true,
+          "approved": false,
+          "reason": "The role is 'ASIC Design CAD Engineer', which falls under Hardware Engineering / ASIC design flows, explicitly included in config.excluded_roles."
         }
       ],
       "audit_status": "completed"
